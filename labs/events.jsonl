@@ -1,0 +1,6 @@
+{"eventId":"lab-e001","eventType":"BookingCreated","schemaVersion":1,"bookingId":"B-100","bookingVersion":1,"hotelId":"H-01","occurredAt":"2026-12-15T08:00:00Z","status":"CREATED"}
+{"eventId":"lab-e002","eventType":"BookingCreated","schemaVersion":1,"bookingId":"B-200","bookingVersion":1,"hotelId":"H-01","occurredAt":"2026-12-15T08:01:00Z","status":"CREATED"}
+{"eventId":"lab-e003","eventType":"BookingCreated","schemaVersion":1,"bookingId":"B-300","bookingVersion":1,"hotelId":"H-02","occurredAt":"2026-12-15T08:02:00Z","status":"CREATED"}
+{"eventId":"lab-e004","eventType":"BookingConfirmed","schemaVersion":1,"bookingId":"B-100","bookingVersion":2,"hotelId":"H-01","occurredAt":"2026-12-15T08:03:00Z","status":"CONFIRMED"}
+{"eventId":"lab-e005","eventType":"BookingConfirmed","schemaVersion":1,"bookingId":"B-200","bookingVersion":2,"hotelId":"H-01","occurredAt":"2026-12-15T08:04:00Z","status":"CONFIRMED"}
+{"eventId":"lab-e006","eventType":"BookingCancelled","schemaVersion":1,"bookingId":"B-100","bookingVersion":3,"hotelId":"H-01","occurredAt":"2026-12-15T08:05:00Z","status":"CANCELLED"}

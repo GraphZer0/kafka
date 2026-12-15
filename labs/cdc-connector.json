@@ -1,0 +1,20 @@
+{
+  "connector.class": "io.debezium.connector.postgresql.PostgresConnector",
+  "tasks.max": "1",
+  "database.hostname": "postgres",
+  "database.port": "5432",
+  "database.user": "lab",
+  "database.password": "local-demo-password",
+  "database.dbname": "booking",
+  "topic.prefix": "bookingraw",
+  "plugin.name": "pgoutput",
+  "publication.name": "booking_lab_pub",
+  "publication.autocreate.mode": "disabled",
+  "slot.name": "booking_lab_slot",
+  "table.include.list": "public.bookings",
+  "snapshot.mode": "initial",
+  "key.converter": "org.apache.kafka.connect.json.JsonConverter",
+  "key.converter.schemas.enable": "false",
+  "value.converter": "org.apache.kafka.connect.json.JsonConverter",
+  "value.converter.schemas.enable": "false"
+}
